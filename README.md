@@ -1,6 +1,6 @@
 # Label-free brick-kiln detector adaptation across borders
 
-Code for the paper *Label-free adaptation of brick-kiln detectors across South Asian borders* (SentinelKilnDB, Sentinel-2).
+Code for the paper *Adapting Brick Kiln Detectors Across South Asian Borders Without Target Labels* (SentinelKilnDB, Sentinel-2).
 
 A detector trained on Uttar Pradesh (India) is adapted to Bangladesh and Pakistan without target labels: confident source-model detections on unlabelled target tiles, a kiln-shape prior, and class-agnostic fine-tuning on source plus pseudo-labelled tiles.
 
