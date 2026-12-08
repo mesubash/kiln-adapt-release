@@ -15,6 +15,8 @@ if os.environ.get("CELL_RUNS") == "raj11m":  # Kaggle YOLO11m Rajshahi (rules.md
     RUNS = {"Rajshahi (11m)": [f"kaggle/out_raj11m/m_raj_s{i}" for i in range(3)]}
 if os.environ.get("CELL_RUNS") == "raj11m_es":  # rules.md "Exact-step control, Rajshahi YOLO11m"
     RUNS = {"Rajshahi (11m)": [f"kaggle/out_raj11m_es/m_raj_s{i}" for i in range(3)]}
+if os.environ.get("CELL_RUNS") == "khulna":  # rules.md "Fifth region: Khulna confirmation"
+    RUNS = {"Khulna (11m)": [f"kaggle/out_khulna_11m/m_khu_s{i}" for i in range(3)], "Khulna (11n)": [f"kaggle/out_khulna_11n/n_khu_s{i}" for i in range(3)]}
 if os.environ.get("CELL_RUNS") == "yolo11s":
     RUNS = {"Dhaka (11s)": [f"work_yolo11s_var/s_dk_s{i}" for i in range(3)], "Punjab (11s)": [f"work_yolo11s_var/s_pb_s{i}" for i in range(3)]}
 PAIRS = [("fix_sc", "source"), ("fix_sc", "control_sc")]
